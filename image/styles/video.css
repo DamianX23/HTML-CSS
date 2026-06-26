@@ -1,0 +1,70 @@
+      .div-example:hover{
+        cursor: pointer;
+      }
+      .thumbnail{
+        width: 100%;
+        vertical-align: middle;
+        margin-bottom: 16px;
+      }
+      .thumbnail-row{
+        position: relative;
+      }
+      .duration{
+        position: absolute;
+        background-color: black;
+        color: white;
+        bottom: 17px;
+        right: 10px;
+        font-family: Roboto, Arial;
+        padding-left: 7px;
+        padding-right: 7px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        border-radius: 3px;
+        font-size: 13px;
+        font-weight: bold;
+      }
+      .Description{
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+      .author, .stats {
+        font-size: 12px;
+        color: rgb(139, 139, 139);
+        margin-bottom: 3px;
+      }
+      
+      .pfp{
+        border-radius: 40px;
+        width: 37px;
+      }
+      .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        column-gap: 16px;
+        row-gap: 40px;
+        margin-left: 90px;
+        margin-right: 20px;
+        margin-top: 80px;
+      }
+      .info-grid{
+        display: grid;
+        grid-template-columns: 50px 1fr;
+      }
+      @media (max-width: 768px) {
+        .grid{
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 999px) and (min-width: 769px) {
+        .grid{
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+
+      @media (min-width: 1000px) {
+        .grid{
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+      }

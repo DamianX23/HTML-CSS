@@ -1,0 +1,56 @@
+body{
+  font-family: Arial;
+}
+.container{
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  max-width: 450px;
+  padding-left: 16px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  padding-right: 16px;
+}
+.pfp{
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  margin-right: 16px;
+}
+.info{
+  line-height: 22px;
+}
+.name{
+  display: flex;
+  flex-direction: row;
+}
+.name2{
+  font-weight: bold;
+}
+.username{
+  color: rgb(111, 111, 111);
+}
+.link{
+  display: flex;
+  flex-direction: row;
+  border-color: rgb(210, 210, 210);
+  border-style: solid;
+  border-width: 1px;
+  height: 96px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+.thumbnail{
+  width: 140px;
+  height: 100px;
+  background-color: rgb(210, 210, 210);  
+}
+.youtube{
+  padding-left: 15px;
+  padding-top: 13px;
+}
+.website{
+  color: rgb(111, 111, 111);
+}

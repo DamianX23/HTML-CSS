@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube clone</title>
+    <link rel="stylesheet" href="styles/video.css">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,440;1,440&display=swap" rel="stylesheet">
+    <style>
+      .thumbnail-link,
+      .video-title-link,
+      .author-link,
+      .profile-link {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .thumbnail-link {
+        display: block;
+        position: relative;
+      }
+
+      .thumbnail-link .thumbnail {
+        display: block;
+        width: 100%;
+      }
+
+      .video-title-link:hover .Description,
+      .author-link:hover .author {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="left">
+        <img class="hamburger-menu-icon" src="icons/hamburger-menu.svg">
+        <img class="youtube-logo-icon" src="icons/youtube-logo.svg">
+      </div>
+      <div class="middle">
+        <input class="textbar" type="text" placeholder="Search...">
+        <button class="search-button">
+          <img class="search-icon" src="icons/search.svg">
+          <div class="tooltip">Search</div>
+        </button>
+        <button class="voice-search-button">
+          <img class="voice-search-icon" src="icons/voice-search-icon.svg">
+          <div class="tooltip">Search With Your Voice</div>
+        </button>
+      </div>
+      <div class="right">
+        <div class="create-icon-container">
+          <img class="create-icon" src="icons/upload.svg">
+          <div class="tooltip">Create</div>
+        </div>
+        <div class="apps-icon-container">
+          <img class="apps-icon" src="icons/youtube-apps.svg">
+          <div class="tooltip">YouTube Apps</div>
+        </div>
+        <div class="notifications-icon-container">
+          <img class="notifications-icon" src="icons/notifications.svg">
+          <div class="noti-count">3</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+        <img class="channel-picture" src="channel-pictures/pfp.png">
+      </div>
+    </div>
+    <div class="sidebar">
+      <div class="sidebar-link">
+        <img src="icons/home.svg">
+        <div>Home</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/explore.svg">
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/subscriptions.svg">
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/originals.svg">
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/youtube-music.svg">
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/library.svg">
+        <div>Library</div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-3.webp" alt="Crazy Tik Toks Taken Moments Before DISASTER thumbnail">
+            <div class="duration">9:13</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@SSSniperWolf" target="_blank" rel="noopener noreferrer" aria-label="Open SSSniperWolf channel">
+              <img class="pfp" src="channel-pictures/channel-3.jpeg" alt="SSSniperWolf channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Crazy Tik Toks Taken Moments Before DISASTER</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@SSSniperWolf" target="_blank" rel="noopener noreferrer">
+              <p class="author">SSSniperWolf</p>
+            </a>
+
+            <p class="stats">12M views &#8226; 1 year ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=G3e-cpL7ofc" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/hq720.webp" alt="HTML &amp; CSS Full Course - Beginner to Pro thumbnail">
+            <div class="duration">6:31:15</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@SuperSimpleDev" target="_blank" rel="noopener noreferrer" aria-label="Open SuperSimpleDev channel">
+              <img class="pfp" src="channel-pictures/pfp.png" alt="SuperSimpleDev channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=G3e-cpL7ofc" target="_blank" rel="noopener noreferrer">
+              <p class="Description">HTML & CSS Full Course - Beginner to Pro</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@SuperSimpleDev" target="_blank" rel="noopener noreferrer">
+              <p class="author">SuperSimpleDev</p>
+            </a>
+
+            <p class="stats">18M views &#8226; 4 years ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/results?search_query=you+need+to+rest+Lone+Traveler" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/hq721.webp" alt="you need to rest thumbnail">
+            <div class="duration">1:00:01</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/results?search_query=Lone+Traveler+YouTube+channel" target="_blank" rel="noopener noreferrer" aria-label="Open Lone Traveler channel">
+              <img class="pfp" src="channel-pictures/sillydog.jpg" alt="Lone Traveler channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/results?search_query=you+need+to+rest+Lone+Traveler" target="_blank" rel="noopener noreferrer">
+              <p class="Description">you need to rest</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/results?search_query=Lone+Traveler+YouTube+channel" target="_blank" rel="noopener noreferrer">
+              <p class="author">Lone Traveler</p>
+            </a>
+
+            <p class="stats">1M views &#8226; 1 year ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-1.webp" alt="Talking Tech and AI with Google CEO Sundar Pichai! thumbnail">
+            <div class="duration">14:20</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@mkbhd" target="_blank" rel="noopener noreferrer" aria-label="Open Marques Brownlee channel">
+              <img class="pfp" src="channel-pictures/channel-1.jpeg" alt="Marques Brownlee channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@mkbhd" target="_blank" rel="noopener noreferrer">
+              <p class="author">Marques Brownlee</p>
+            </a>
+
+            <p class="stats">3.4M views &#8226; 6 months ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-2.webp" alt="Try Not to Laugh Challenge #9 thumbnail">
+            <div class="duration">8:22</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@markiplier" target="_blank" rel="noopener noreferrer" aria-label="Open Markiplier channel">
+              <img class="pfp" src="channel-pictures/channel-2.jpeg" alt="Markiplier channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Try Not to Laugh Challenge #9</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@markiplier" target="_blank" rel="noopener noreferrer">
+              <p class="author">Markiplier</p>
+            </a>
+
+            <p class="stats">19M views &#8226; 4 years ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=094y1Z2wpJg" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-4.webp" alt="The Simplest Math Problem No One Can Solve - Collatz Conjecture thumbnail">
+            <div class="duration">22:09</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@veritasium" target="_blank" rel="noopener noreferrer" aria-label="Open Veritasium channel">
+              <img class="pfp" src="channel-pictures/channel-4.jpeg" alt="Veritasium channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=094y1Z2wpJg" target="_blank" rel="noopener noreferrer">
+              <p class="Description">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@veritasium" target="_blank" rel="noopener noreferrer">
+              <p class="author">Veritasium</p>
+            </a>
+
+            <p class="stats">18M views &#8226; 4 months ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=86CQq3pKSUw" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-5.webp" alt="Kadane&#x27;s Algorithm to Maximum Sum Subarray Problem thumbnail">
+            <div class="duration">11:17</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/c/CSDojo" target="_blank" rel="noopener noreferrer" aria-label="Open CS Dojo channel">
+              <img class="pfp" src="channel-pictures/channel-5.jpeg" alt="CS Dojo channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=86CQq3pKSUw" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Kadane's Algorithm to Maximum Sum Subarray Problem</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/c/CSDojo" target="_blank" rel="noopener noreferrer">
+              <p class="author">CS Dojo</p>
+            </a>
+
+            <p class="stats">519K views &#8226; 5 year ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=yXWw0_UfSFg" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-6.webp" alt="Anything You Can Fit In The Circle I’ll Pay For thumbnail">
+            <div class="duration">19:59</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@MrBeast" target="_blank" rel="noopener noreferrer" aria-label="Open MrBeast channel">
+              <img class="pfp" src="channel-pictures/channel-6.jpeg" alt="MrBeast channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=yXWw0_UfSFg" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Anything You Can Fit In The Circle I’ll Pay For</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@MrBeast" target="_blank" rel="noopener noreferrer">
+              <p class="author">MrBeast</p>
+            </a>
+
+            <p class="stats">141M views &#8226; 1 year ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=lFm4EM1juls" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-8.webp" alt="Inside The World&#x27;s Biggest Passenger Plane thumbnail">
+            <div class="duration">7:12</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@adin" target="_blank" rel="noopener noreferrer" aria-label="Open Tech Vision channel">
+              <img class="pfp" src="channel-pictures/channel-8.jpeg" alt="Tech Vision channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=lFm4EM1juls" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Inside The World's Biggest Passenger Plane</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@adin" target="_blank" rel="noopener noreferrer">
+              <p class="author">Tech Vision</p>
+            </a>
+
+            <p class="stats">3.7M views &#8226; 10 months ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=ixmxOlcrlUc" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-9.webp" alt="The SECRET to Super Human STRENGTH thumbnail">
+            <div class="duration">13:17</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/@OFFICIALTHENXSTUDIOS" target="_blank" rel="noopener noreferrer" aria-label="Open ThenX channel">
+              <img class="pfp" src="channel-pictures/channel-9.jpeg" alt="ThenX channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=ixmxOlcrlUc" target="_blank" rel="noopener noreferrer">
+              <p class="Description">The SECRET to Super Human STRENGTH</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/@OFFICIALTHENXSTUDIOS" target="_blank" rel="noopener noreferrer">
+              <p class="author">ThenX</p>
+            </a>
+
+            <p class="stats">20M views &#8226; 3 years ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=0nZuYyXET3s" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-11.webp" alt="Dubai&#x27;s Crazy Underwater Train and Other Things #Only in Dubai thumbnail">
+            <div class="duration">4:10</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/c/Destinationtips" target="_blank" rel="noopener noreferrer" aria-label="Open Destination Tips channel">
+              <img class="pfp" src="channel-pictures/channel-11.jpeg" alt="Destination Tips channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=0nZuYyXET3s" target="_blank" rel="noopener noreferrer">
+              <p class="Description">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/c/Destinationtips" target="_blank" rel="noopener noreferrer">
+              <p class="author">Destination Tips</p>
+            </a>
+
+            <p class="stats">3M views &#8226; 1 year ago</p>
+          </div>
+        </div>
+      </div>
+      <div class="div-example">
+        <div class="thumbnail-row">
+          <a class="thumbnail-link" href="https://www.youtube.com/watch?v=9iMGFqMmUFs" target="_blank" rel="noopener noreferrer">
+            <img class="thumbnail" src="thumbnails/thumbnail-12.webp" alt="What would happen if you didn’t drink water? - Mia Nacamulli thumbnail">
+            <div class="duration">4:51</div>
+          </a>
+        </div>
+
+        <div class="info-grid">
+          <div class="profile">
+            <a class="profile-link" href="https://www.youtube.com/teded" target="_blank" rel="noopener noreferrer" aria-label="Open TED-Ed channel">
+              <img class="pfp" src="channel-pictures/channel-12.jpeg" alt="TED-Ed channel picture">
+            </a>
+          </div>
+
+          <div class="info">
+            <a class="video-title-link" href="https://www.youtube.com/watch?v=9iMGFqMmUFs" target="_blank" rel="noopener noreferrer">
+              <p class="Description">What would happen if you didn’t drink water? - Mia Nacamulli</p>
+            </a>
+
+            <a class="author-link" href="https://www.youtube.com/teded" target="_blank" rel="noopener noreferrer">
+              <p class="author">TED-Ed</p>
+            </a>
+
+            <p class="stats">12M views &#8226; 5 years ago</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

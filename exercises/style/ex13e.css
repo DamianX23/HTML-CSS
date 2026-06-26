@@ -1,0 +1,54 @@
+body{
+  font-family: Arial;
+}
+.header{
+  color: rgba(133, 133, 133, 0.797);
+  margin-bottom: 20px;
+}
+.container{
+  border: none;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+  padding-top: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  max-width: 410px;
+}
+.email{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.image{
+  height: 60px;
+  width: 60px;
+  border-radius: 30px;
+}
+.email-info{
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-left: 10px;
+  line-height: 22px;
+
+}
+.first-row{
+  display: flex;
+  flex:1;
+  justify-content: space-between;
+}
+.name{
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 3px;
+}
+
+.subject{
+  font-weight: bold;
+}
+.message{
+  color: rgba(133, 133, 133, 0.797);
+}
